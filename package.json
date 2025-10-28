@@ -1,0 +1,30 @@
+{
+  "name": "ecommerce-admin-api",
+  "version": "1.0.0",
+  "description": "A simple back-end APIs that can power a web admin dashboard for e-commerce managers.",
+  "main": "index.js",
+  "scripts": {
+    "create-db": "cross-env NODE_ENV=development npx sequelize-cli db:create",
+    "migration": "cross-env NODE_ENV=development npx sequelize-cli db:migrate",
+    "seeder": "cross-env NODE_ENV=development npx sequelize-cli db:seed:all",
+    "appdb:setup": "npm run create-db && npm run migration && npm run seeder",
+    "start": "node .",
+    "dev": "nodemon ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.5.0",
+    "express": "^5.1.0",
+    "express-validator": "^7.2.1",
+    "mysql2": "^3.14.1",
+    "sequelize": "^6.37.7"
+  },
+  "devDependencies": {
+    "cross-env": "^7.0.3",
+    "nodemon": "^3.1.10",
+    "sequelize-cli": "^6.6.3"
+  }
+}
